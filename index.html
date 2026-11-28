@@ -1,36 +1,42 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Returns to Effort and Growth Mindset · About the project</title>
-  <meta name="description" content="Hello! In this website you will find everything on the REMind project, where we look to explore the role of effort in shaping equality of opportunity, the economic returns to effort and how having a growth or fixed mindset can impact people's lives.">
-  <!-- Vista previa al compartir el enlace en redes (imagen de 1200x630 px).
-       IMPORTANTE: para que funcione en redes, og:image debe ser una URL absoluta,
-       p. ej. https://TU-USUARIO.github.io/TU-REPO/images/og.png -->
+  <meta name="description" content="The REMind project investigates how effort shapes individual achievement and social inequality, exploring the role of growth mindset, social background, and individual differences.">
+
+  <!-- Social media preview -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Returns to Effort and Growth Mindset">
-  <meta property="og:description" content="Hello! In this website you will find everything on the REMind project, where we look to explore the role of effort in shaping equality of opportunity, the economic returns to effort and how having a growth or fixed mindset can impact people's lives.">
+  <meta property="og:description" content="REMind investigates how effort shapes individual achievement and social inequality, exploring the role of growth mindset, social background, and individual differences.">
   <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPO/images/og.png">
+
   <link rel="icon" href="images/newlogo.png" type="image/png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="site.css">
+
   <style>
-    /* Barra superior: logos a la izquierda, menú a la derecha */
+    /* Header: logos on the left, navigation on the right */
     .header-inner { justify-content: space-between; gap: 1rem; }
     .funding-logos { display: flex; align-items: center; gap: 1.2rem; flex: 0 0 auto; }
     .funding-logos img { height: 56px; width: auto; display: block; }
     .funding-logos img:nth-child(n+2) { height: 32px; }
 
-    /* Barra de financiación: una sola línea de texto, a la izquierda */
+    /* Funding bar */
     .funding-bar { background: #fff; border-bottom: 1px solid rgba(0, 0, 0, 0.1); }
     .funding-bar-inner { padding-block: 0.55rem; }
     .funding-bar p { margin: 0; text-align: left; font-size: 0.85rem; line-height: 1.4; color: var(--ink-2); }
+
     @media (min-width: 1000px) {
       .funding-bar p { white-space: nowrap; }
     }
+
     @media (max-width: 700px) {
       .funding-logos { gap: 0.6rem; }
       .funding-logos img { height: 42px; }
@@ -38,17 +44,20 @@
     }
   </style>
 </head>
+
 <body>
 
-  <!-- ===== CABECERA (igual en todas las páginas) ===== -->
+  <!-- ===== HEADER ===== -->
   <header class="site-header">
     <div class="container header-inner">
-    <div class="funding-logos">
-      <img src="images/MICIU+AEI.jpg" alt="Ministerio de Ciencia, Innovación y Universidades · Agencia Estatal de Investigación">
-      <img src="images/uc3macronimo.png" alt="Universidad Carlos III de Madrid">
-      <img src="images/IJL_letras.png" alt="Instituto Juan Linz">
-    </div>
+      <div class="funding-logos">
+        <img src="images/MICIU+AEI.jpg" alt="Ministerio de Ciencia, Innovación y Universidades · Agencia Estatal de Investigación">
+        <img src="images/uc3macronimo.png" alt="Universidad Carlos III de Madrid">
+        <img src="images/IJL_letras.png" alt="Instituto Juan Linz">
+      </div>
+
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
       <nav class="nav">
         <ul>
           <li><a href="index.html">About the project</a></li>
@@ -60,24 +69,26 @@
     </div>
   </header>
 
-  <!-- ===== FINANCIACIÓN (obligatoria en todas las páginas): referencia + logo MICIU + logo AEI ===== -->
+  <!-- ===== FUNDING BAR ===== -->
   <div class="funding-bar">
     <div class="container funding-bar-inner">
-      <p>Funded by <strong>Ministerio de Ciencia, Innovación y Universidades</strong>, <strong>Agencia Estatal de Investigación</strong> / PID2025-174642NB-I00</strong>/ 10.13039/501100011033</p>
+      <p>Funded by <strong>Ministerio de Ciencia, Innovación y Universidades</strong>, <strong>Agencia Estatal de Investigación</strong> / PID2025-174642NB-I00 / 10.13039/501100011033</p>
     </div>
   </div>
 
   <main>
-    <!-- ===== PORTADA ===== -->
+
+    <!-- ===== HERO ===== -->
     <div class="hero">
       <div class="container">
         <p class="eyebrow">Research project · 2026–2029</p>
+
         <h1>Returns to Effort and Growth Mindset</h1>
+
         <p class="lead">
-          Hello! In this website you will find everything on the REMind project, where we look
-          to explore the role of effort in shaping equality of opportunity, the economic returns
-          to effort and how having a growth or fixed mindset can impact people's lives.
+          REMind investigates how effort shapes individual achievement and social inequality, exploring the role of growth mindset, social background, and individual differences.
         </p>
+
         <div class="buttons">
           <a class="btn btn-primary" href="publications.html">Contact us</a>
           <a class="btn btn-ghost" href="team.html">Meet the team</a>
@@ -86,56 +97,72 @@
     </div>
 
     <div class="container">
-      <!-- ===== RESUMEN ===== -->
+
+      <!-- ===== OVERVIEW ===== -->
       <section>
         <h2>Overview</h2>
+
         <p>
-          Is getting ahead in Spain about talent, hard work or luck? We know a lot about how
-          ability pays off, but much less about effort. We want to find out what effort is
-          really worth, and how growth mindset (the belief that you can improve with practice)
-          fits in.
+          The <strong>Returns to Effort and Growth Mindset (REMind)</strong> project investigates how effort shapes individual achievement and social inequality. It examines how the returns to effort vary across social groups and stages of the life course, with particular attention to age, gender, socioeconomic background, and the role of growth mindset.
         </p>
+
         <p>
-          To do it, we'll follow young and older adults in Spain over time, test a short online
-          growth mindset course, and analyze data on teenagers from around the world. The goal:
-          see who gets rewarded for trying hard, and how we can help more people get there.
+          REMind combines longitudinal surveys, experimental methods, and international datasets to study the relationship between effort, beliefs, and achievement. By bringing together sociological, economic, and psychological perspectives, the project aims to generate new evidence on the mechanisms linking effort and social inequality.
         </p>
       </section>
 
-      <!-- ===== OBJETIVOS ===== -->
+      <!-- ===== OBJECTIVES ===== -->
       <section>
         <h2>Objectives</h2>
+
         <div class="grid-3">
+
           <div class="card">
             <div class="icon">🎯</div>
-            <h3>Measure the payoff of effort</h3>
-            <p>Does trying hard pay off? And does it depend on age, gender or family background?</p>
+            <h3>Understanding the Returns to Effort</h3>
+            <p>
+              We examine how effort translates into educational, occupational, and economic outcomes throughout the life course. We explore how these returns differ across age, gender, and socioeconomic groups.
+            </p>
           </div>
+
           <div class="card">
             <div class="icon">🔬</div>
-            <h3>Link mindset and effort</h3>
-            <p>Does believing you can improve make teens try harder and do better at school?</p>
+            <h3>Exploring Growth Mindset</h3>
+            <p>
+              We investigate how beliefs about the development of abilities shape effort and achievement. We also evaluate whether growth mindset interventions can improve educational outcomes.
+            </p>
           </div>
+
           <div class="card">
             <div class="icon">🎓</div>
-            <h3>Can a growth mindset be taught?</h3>
-            <p>We'll run an online course to boost people's growth mindset, then test whether it made a difference to their effort and results.</p>
+            <h3>Understanding Social Inequalities</h3>
+            <p>
+              We explore how family background, gender, and personality shape effort, aspirations, and achievement. We aim to identify the mechanisms underlying inequalities in opportunities and outcomes.
+            </p>
           </div>
+
         </div>
       </section>
 
-      <!-- ===== FINANCIACIÓN ===== -->
+      <!-- ===== FUNDING ===== -->
       <section>
         <h2>Funding</h2>
+
         <div class="funding">
-          <span>This research project is funded by the <strong>Agencia Estatal de Investigación</strong> under the 2025 annual call for “Proyectos de Generación de Conocimiento” (Grant reference <strong>PID2025-174642NB-I00</strong>).</span>
-          <span>Hosted at <strong>Universidad Carlos III de Madrid, Instituto Juan Linz</strong>.</span>
+          <span>
+            This research project is funded by the <strong>Agencia Estatal de Investigación</strong> under the 2025 annual call for “Proyectos de Generación de Conocimiento” (Grant reference <strong>PID2025-174642NB-I00</strong>).
+          </span>
+
+          <span>
+            Hosted at <strong>Universidad Carlos III de Madrid, Instituto Juan Linz</strong>.
+          </span>
         </div>
       </section>
+
     </div>
   </main>
 
-  <!-- ===== PIE (igual en todas las páginas) ===== -->
+  <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© <span class="year">2026</span> Returns to Effort and Growth Mindset</span>
@@ -144,5 +171,6 @@
   </footer>
 
   <script src="site.js"></script>
+
 </body>
 </html>
